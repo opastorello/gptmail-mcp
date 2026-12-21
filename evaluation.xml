@@ -1,0 +1,42 @@
+<evaluation>
+  <qa_pair>
+    <question>Create an inbox with local part "evalqa1" on the domain skynoble.cyou. Is skynoble.cyou a wildcard domain, meaning any subdomain of it can be used as an address domain? Answer True or False.</question>
+    <answer>True</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>On what date was the domain blog.vvvv.ee added to GPTMail's domain list? Answer in YYYY-MM-DD format.</question>
+    <answer>2025-11-20</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>Which mail host is the MX record for the domain ai3655.site? Answer with the hostname only.</question>
+    <answer>email.chatgpt.org.uk</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>Is the site's MX check for the domain ai3655.site marked valid? Answer True or False.</question>
+    <answer>True</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>Using skynoble.cyou as a wildcard domain, can you create an inbox whose domain is the subdomain "qa-sub.skynoble.cyou"? Answer True or False.</question>
+    <answer>True</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>Create a fresh inbox with local part "evalqa6" on the domain duneamber.cyou, then list its messages. How many messages does it contain? Answer with the number only.</question>
+    <answer>0</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>Create a fresh inbox with local part "evalqa7" on the domain duneamber.cyou, then clear it. How many messages were removed? Answer with the number only.</question>
+    <answer>0</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>Between the domains blog.vvvv.ee and skynoble.cyou, which one was added to GPTMail's domain list first? Answer with the domain name only.</question>
+    <answer>blog.vvvv.ee</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>Does GPTMail's current public domain list include the domain blog.ctrl.li? Answer True or False.</question>
+    <answer>True</answer>
+  </qa_pair>
+  <qa_pair>
+    <question>Create an inbox with local part "evalqa10" on the domain meadowcrisp70.bond, then wait up to 4 seconds for a message from the sender "nobody-here@example.com". Does the wait tool return a message or an error? Answer "message" or "error".</question>
+    <answer>error</answer>
+  </qa_pair>
+</evaluation>
